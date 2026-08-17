@@ -1,0 +1,179 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carta Secreta</title>
+  <style>
+    body {
+      font-family: 'Simonetta', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #dc8ba6;
+    }
+    
+    .screen {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    height: auto;
+    padding: 30px 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+    .notepad {
+    background-color: #fff0f6;
+    border: 3px solid #020001;
+    padding: 20px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    box-sizing: border-box;
+    text-align: left;
+    font-family: 'Simonetta', cursive, sans-serif;
+    line-height: 1.6;
+
+    }
+    .active {
+      display: flex;
+    }
+    .password-screen {
+      flex-direction: column;
+    }
+    .keypad {
+      display: grid;
+      grid-template-columns: repeat(3, 60px);
+      gap: 10px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+    .key {
+      background-color: #e8a0bf;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      padding: 15px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .key:hover {
+      background-color: #d87fa5;
+    }
+    .input-display {
+      font-size: 24px;
+      margin-top: 20px;
+      letter-spacing: 8px;
+    }
+    .notepad {
+      background-color: #fff0f7;
+      border: 3px solid #000000;
+      padding: 20px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 500px;
+      text-align: left;
+      font-family: 'Playfair Display', serif;
+      line-height: 1.6;
+   
+      .foto-pandas {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+    border-radius: 20px;
+    border: 3px solid #efb3c5;
+    box-shadow: 0 8px 25px rgba(190, 100, 140, 0.25);
+}
+      </style>
+</head>
+<body>
+
+<div id="passwordScreen" class="screen password-screen active">
+  <h2>🔒 Enter password</h2>
+  <div class="input-display" id="inputDisplay">••••</div>
+  <div class="keypad">
+    <button class="key" onclick="enterDigit('1')">1</button>
+    <button class="key" onclick="enterDigit('2')">2</button>
+    <button class="key" onclick="enterDigit('3')">3</button>
+    <button class="key" onclick="enterDigit('4')">4</button>
+    <button class="key" onclick="enterDigit('5')">5</button>
+    <button class="key" onclick="enterDigit('6')">6</button>
+    <button class="key" onclick="enterDigit('7')">7</button>
+    <button class="key" onclick="enterDigit('9')">9</button>
+    <button class="key" onclick="enterDigit('8')">8</button>
+    <div></div>
+    <button class="key" onclick="enterDigit('0')">0</button>
+    <div></div>
+  </div>
+</div>
+
+<div id="notepadScreen" class="screen">
+  <div class="notepad">
+    <h3>✨21 de Agosto✨ </h3>
+    <h4>Mi venezolano hermoso </h4>
+    <p>
+      Para el amor de mi vida:
+
+Hoy cumplimos 9 meses juntos, y no puedo evitar mirar hacia atrás y pensar en todo lo hermoso que hemos vivido desde que nuestras vidas decidieron encontrarse. Puede parecer que 9 meses son poco tiempo, pero cuando se trata de ti, siento que hemos creado un mundo entero lleno de recuerdos, momentos, risas, abrazos y muchísimo amor.
+
+Quiero que sepas lo especial que eres para mí. Llegaste a mi vida y, sin darme cuenta, comenzaste a ocupar un lugar en mi corazón que nadie más podría ocupar. Contigo aprendí que amar no solamente significa decir "te amo", sino también cuidar, escuchar, acompañar, entender y elegir a esa persona una y otra vez, incluso en los días difíciles.
+
+Gracias por cada sonrisa que me has regalado, por cada abrazo que me hizo sentir que todo estaría bien, por cada palabra bonita y por cada momento en el que simplemente estuviste a mi lado. Gracias por ser tú, con tus virtudes, tus defectos, tus locuras y esa manera tan tuya de hacerme sentir especial.
+
+Me encanta compartir mi vida contigo. Me encanta saber que tengo a alguien con quien puedo reírme de las cosas más tontas, hablar durante horas, crear recuerdos y soñar con todo lo que todavía nos queda por vivir.
+
+Estos 9 meses me han demostrado que no quiero contar solamente los meses que llevamos juntos, sino todos los momentos que todavía nos faltan por vivir. Quiero seguir conociéndote, seguir creciendo contigo, seguir descubriendo nuevas razones para enamorarme de ti y construir poco a poco nuestra propia historia.
+
+Ojalá pudiera explicarte con palabras todo lo que siento por ti, pero a veces el amor que tengo es tan grande que cualquier palabra se queda pequeña. Solo puedo decirte que te amo muchísimo y que me hace feliz saber que, entre tantas personas en este mundo, tuve la suerte de encontrarte a ti.
+
+Feliz 9 meses, mi amor. 
+
+Gracias por estos meses tan bonitos, por formar parte de mi vida y por hacer que mi corazón tenga un motivo más para sonreír cada día.
+
+Y si pudiera volver al día en que todo comenzó, te elegiría otra vez.
+Y otra vez.
+Y todas las veces que fueran necesarias.
+
+Te amo hoy, te amo en estos 9 meses y espero poder amarte en todos los meses, años y momentos que nos quedan por vivir juntos. 
+
+<p>
+    Te amo hoy, te amo en estos 9 meses y espero poder amarte en todos los meses, años y momentos que nos quedan por vivir juntos. 
+</p>
+
+<p class="firma">
+    Con todo mi amor:<br>
+    Angiie, tu carajita. ❤️
+</p>
+
+<img src="pandas.jpeg" alt="Pandas enamorados" class="foto-pandas">
+
+    
+
+<script>
+  const correctPassword = '2108';
+  let input = '';
+
+  function enterDigit(digit) {
+    if (input.length < 4) {
+      input += digit;
+    }
+
+    const display = document.getElementById('inputDisplay');
+    display.textContent = input.padEnd(4, '•');
+
+    if (input.length === 4) {
+      if (input === correctPassword) {
+        document.getElementById('passwordScreen').classList.remove('active');
+        document.getElementById('notepadScreen').classList.add('active');
+      } else {
+        alert('Contraseña incorecta, intenta de nuevo');
+        input = '';
+        display.textContent = '••••';
+      }
+    }
+  }
+</script>
+
+</body>
+</html>
